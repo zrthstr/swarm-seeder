@@ -1,0 +1,25 @@
+{
+  "manifest": {
+    "sources": [
+      "http://127.0.0.1:8193/torrents.json"
+    ],
+    "timeout_seconds": 30,
+    "username": "",
+    "password_file": ""
+  },
+  "client": {
+    "type": "transmission",
+    "rpc_url": "http://127.0.0.1:9091/transmission/rpc",
+    "username": "swarmseed",
+    "password_file": "/var/lib/swarmseed/rpc-password"
+  },
+  "selection": {
+    "strategy": "least-seeded",
+    "min_seeders": 1,
+    "max_seeders": 0,
+    "collections": [],
+    "sample_size": 0,
+    "max_add_per_run": 10,
+    "max_disk_bytes": 53687091200
+  }
+}
