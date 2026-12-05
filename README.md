@@ -51,4 +51,13 @@ internal/manifest    swarm-health manifest loader (HTTP or file)
 internal/selector    selection strategies (Strategy interface + least-seeded)
 internal/client      torrent-client interface + transmission backend
 internal/magnet      magnet-link builder
+nix/module.nix       NixOS service module (used by flake.nix)
+deploy/              deploy guide
 ```
+
+## Deploy
+
+A Nix flake exposes the binary (`packages.<system>.swarmseed`) and a NixOS
+module (`nixosModules.swarmseed`) — a hardened `DynamicUser` oneshot + timer that
+runs one seeding round per tick against an existing `transmission-daemon`. See
+[deploy/README.md](deploy/README.md).
