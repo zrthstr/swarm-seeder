@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -u
 
-OUTDIR="${1:-${TEXTFILE_DIR:-/var/lib/node_exporter/textfile}}"
+OUTDIR="${1:-${TEXTFILE_DIR:-/var/lib/node_exporter/textfile_collector}}"
 URL="${TRANSMISSION_URL:-http://127.0.0.1:9091/transmission/rpc}"
 AUTH=()
 [ -n "${TRANSMISSION_AUTH:-}" ] && AUTH=(-u "$TRANSMISSION_AUTH")
